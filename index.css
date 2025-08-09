@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(https://st2.depositphotos.com/2459687/10840/v/950/depositphotos_108401850-stock-illustration-abstract-math-number-background-vector.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 0%;
+
+}
+.parent .container{
+    height: 300px;
+    width: 312px;
+    border: 1px solid transparent;
+    box-shadow: 0px 0px 3px black;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 39px;
+    background-color: rgba(225, 228, 230, 0.856);
+   
+}
+h3{
+    
+    font-size: 93px;
+    color:black;
+}
+.parent .btns button{
+    background-color:transparent;
+    border: 0px solid ;
+    cursor: pointer;
+}
+.parent .btns{
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
